@@ -46,7 +46,7 @@ export default function CTA() {
   return (
     <section
       id="rezerwacja"
-      className="py-20 px-4 sm:px-6 lg:px-8 min-h-screen bg-[radial-gradient(circle_at_center,_rgba(255,193,82,0.12),_transparent_40%),#0a0908]"
+      className="flex justify-center items-center py-20 px-4 sm:px-6 lg:px-8 min-h-screen bg-[radial-gradient(circle_at_center,_rgba(255,193,82,0.12),_transparent_40%),#0a0908]"
     >
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12">

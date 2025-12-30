@@ -31,7 +31,7 @@ export default function Services() {
   return (
     <section
       id="uslugi"
-      className="py-20 px-4 sm:px-6 lg:px-8 min-h-screen bg-[radial-gradient(circle_at_top,_rgba(255,193,82,0.14),_transparent_45%),radial-gradient(circle_at_bottom,_rgba(255,255,255,0.06),_transparent_40%),#0b0908]"
+      className="flex justify-center items-center py-20 px-4 sm:px-6 lg:px-8 min-h-screen bg-[radial-gradient(circle_at_top,_rgba(255,193,82,0.14),_transparent_45%),radial-gradient(circle_at_bottom,_rgba(255,255,255,0.06),_transparent_40%),#0b0908]"
     >
       <div className="max-w-7xl mx-auto">
         <ScrollAnimation className="text-center mb-16 animate-fade-in-up">
