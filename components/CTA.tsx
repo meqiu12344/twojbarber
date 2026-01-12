@@ -82,7 +82,7 @@ export default function CTA() {
                 <div>
                   <h4 className="font-bold text-white mb-1">Kontakt</h4>
                   <p className="text-gray-400">+48 123 456 789</p>
-                  <p className="text-gray-400">info@brylez brodą.pl</p>
+                  <p className="text-gray-400">info@twojbarber.pl</p>
                 </div>
               </div>
 

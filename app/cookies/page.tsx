@@ -139,7 +139,7 @@ export default function Cookies() {
               <p className="mb-4">
                 W sprawach dotyczących Polityki Cookies prosimy o kontakt:
               </p>
-              <p className="mb-2">Email: <a href="mailto:kontakt@brylezbroda.pl" className="text-amber-600 hover:text-amber-500">kontakt@brylezbroda.pl</a></p>
+              <p className="mb-2">Email: <a href="mailto:kontakt@twojbarber.pl" className="text-amber-600 hover:text-amber-500">kontakt@twojbarber.pl</a></p>
               <p className="mb-2">Telefon: +48 123 456 789</p>
             </section>
 

@@ -15,14 +15,14 @@ export default function PolitykaPrivatnosci() {
               <p className="mb-4">
                 Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych 
                 przekazanych przez Użytkowników w związku z korzystaniem przez nich z usług dostępnych 
-                w serwisie Bryle z Brodą.
+                w serwisie Twój Barber.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold text-white mb-4">2. Administrator danych</h2>
               <p className="mb-4">
-                Administratorem danych osobowych jest Bryle z Brodą, ul. Główna 42, 00-123 Warszawa, 
+                Administratorem danych osobowych jest Twój Barber, ul. Główna 42, 00-123 Warszawa, 
                 NIP: 123-456-78-90.
               </p>
             </section>
@@ -95,8 +95,8 @@ export default function PolitykaPrivatnosci() {
               <h2 className="text-2xl font-bold text-white mb-4">9. Kontakt</h2>
               <p className="mb-4">
                 W sprawach związanych z ochroną danych osobowych można skontaktować się pod adresem: 
-                <a href="mailto:kontakt@brylezbroda.pl" className="text-amber-600 hover:text-amber-500 ml-1">
-                  kontakt@brylezbroda.pl
+                <a href="mailto:kontakt@twojbarber.pl" className="text-amber-600 hover:text-amber-500 ml-1">
+                  kontakt@twojbarber.pl
                 </a>
               </p>
             </section>

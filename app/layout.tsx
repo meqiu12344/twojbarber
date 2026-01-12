@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bryle z Brodą | Salon Barberski",
+  title: "Twój Barber | Salon Barberski",
   description: "Salon barberski oferujący usługi golenia, strzyżenia, kursy barberskie i certyfikaty.",
 };
 

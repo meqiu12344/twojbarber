@@ -14,14 +14,14 @@ export default function Regulamin() {
               <h2 className="text-2xl font-bold text-white mb-4">§1 Postanowienia ogólne</h2>
               <p className="mb-4">
                 Niniejszy Regulamin określa zasady korzystania z usług świadczonych przez salon 
-                barberski Bryle z Brodą oraz zasady rezerwacji wizyt.
+                barberski Twój Barber oraz zasady rezerwacji wizyt.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold text-white mb-4">§2 Definicje</h2>
               <ul className="list-disc list-inside space-y-2 ml-4">
-                <li><strong>Salon</strong> - salon barberski Bryle z Brodą, ul. Główna 42, 00-123 Warszawa</li>
+                <li><strong>Salon</strong> - salon barberski Twój Barber, ul. Główna 42, 00-123 Warszawa</li>
                 <li><strong>Klient</strong> - osoba korzystająca z usług Salonu</li>
                 <li><strong>Usługa</strong> - wszelkie usługi barberskie oferowane przez Salon</li>
                 <li><strong>Rezerwacja</strong> - zamówienie terminu wizyty w Salonie</li>
@@ -110,10 +110,10 @@ export default function Regulamin() {
 
             <section>
               <h2 className="text-2xl font-bold text-white mb-4">§11 Kontakt</h2>
-              <p className="mb-2">Bryle z Brodą</p>
+              <p className="mb-2">Twój Barber</p>
               <p className="mb-2">ul. Główna 42, 00-123 Warszawa</p>
               <p className="mb-2">Tel: +48 123 456 789</p>
-              <p className="mb-2">Email: kontakt@brylezbroda.pl</p>
+              <p className="mb-2">Email: kontakt@twojbarber.pl</p>
             </section>
 
             <div className="mt-12 pt-8 border-t border-gray-800">

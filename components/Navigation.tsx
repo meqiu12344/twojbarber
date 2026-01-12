@@ -12,7 +12,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-xl font-bold text-white sm:inline">Bryle z Brodą</span>
+            <span className="text-xl font-bold text-white sm:inline">Twój Barber</span>
           </Link>
 
           {/* Desktop Menu */}

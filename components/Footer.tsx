@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Kolumna 1 - Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <span className="text-xl font-bold text-amber-600">Bryle z Brodą</span>
+              <span className="text-xl font-bold text-amber-600">Twój Barber</span>
             </div>
             <p className="text-gray-400 text-sm">
               Profesjonalny salon barberski łączący tradycję z nowoczesnością.
@@ -43,7 +43,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-gray-400">
               <li>📍 ul. Główna 42, Warszawa</li>
               <li>📞 +48 123 456 789</li>
-              <li>✉️ info@brylezbroda.pl</li>
+              <li>✉️ info@twojbarber.pl</li>
               <li className="pt-2">
                 <div className="flex gap-4">
                   <a href="#" className="text-gray-400 hover:text-amber-600 transition" title="Facebook">
@@ -64,7 +64,7 @@ export default function Footer() {
         {/* Separator */}
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-            <p>&copy; 2025 Bryle z Brodą. Wszystkie prawa zastrzeżone.</p>
+            <p>&copy; 2025 Twój Barber. Wszystkie prawa zastrzeżone.</p>
             <div className="flex gap-6 mt-4 md:mt-0">
               <a href="/polityka-prywatnosci" className="hover:text-amber-600 transition">Polityka Prywatności</a>
               <a href="/regulamin" className="hover:text-amber-600 transition">Regulamin</a>
